@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en" style="scroll-behavior: smooth;">
+
+    <head>
+        <title>html for begginers</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+    </head>
+
+    <body style="background-color: rgb(253, 253, 251);">
+
+      <div style="background-color: black;">
+        <h3 style="color: white; text-align: center; font-size: 50px; float: center
+        ;">HTML TUTORIALS FOR BEGINNERS </h3>
+        <img src="images/technick.png" alt="nick logo" style="width: 100%; ">
+      </div>
+
+      <hr size="2px" color="green">
+
+    <p>
+        <div 
+          style="background-color: antiquewhite;">
+          <img src="images/niko.png" alt="nicholas profile" 
+          style="width: 160px; border-radius: 80px; float: left; margin-right: 10px;"/>
+
+          <h2><strong>NIKO NICK (TECHNICK)</strong></h2>
+          <p>
+            <u style="color: green;">Contact me☎️:</u> <br>
+
+            <em>whatsApp:</em> 
+              <a href="https://wa.me/+254713189281?text=Hi Nick, i would like to" target="_blank">chat on whatsApp</a> <br>
+
+            <em>facebook:</em>
+              <a href="https://m.me/Nicho Las?text=hi nick, i would like to" target="_blank">chat on facebook</a> <br>
+
+            <em>Email:</em>
+              <a href="mailto:odhiambonicholas390@gmail.com">send email</a><br>
+              website: <a href="odhiambonicholas.com.free">odhiambonicholas.com.free</a>
+
+          </p>
+
+          <a href="images/niko.png" style="margin-right: 10px;">view profile</a>
+        </div>
+
+        <h1>Table of contents</h1>
+
+        <div class="Toc">
+          <a href="#section3">Go to section 3</a>
+        </div>
+
+      <section id="section 1">
+        <h1 
+        style="color:purple;
+        font-weight: bold;
+        text-align: center;
+        font-size: 30px;
+        "><strong>Introduction to HTML</strong></h1>
+      
+        <b>HTML</b> stands for <strong style="color: cornflowerblue;">hypertext markup langage</strong>.
+        Html is not a programing language, instead is a markup language used to came up with a structure of a web page.
+        A web page is just a document that is accessed through the internet. Html is used just for a structure of the 
+        web page.
+        Think of it as a skeleton of a web site or a web page. <br> <br>
+
+        <strong style="color: crimson;">Why studing HTML is important?</strong> <br>
+        These are some of the advantages of HTML;
+
+        <ul>
+          <li><strong>Simple syntax: </strong>Html is easy to learn.</li>
+          <li><strong>Universality:</strong> Html is widely spread supported</li>
+          <li>Is the Fundamental language for the web.(is core of all web pages)</li>
+          <li>Is the standard language for creating web pages and web applications.</li>
+          <li>Supported by all browsers</li>
+          <li><strong>Need no special software: </strong>To run html you only need a text editor and a browser.</li>
+        </ul>
+
+        <strong style="color: red;">How is html applicable?</strong>
+
+        <br> These are some areas where html is applicable;
+
+        <ol type="i" style="color: darkblue;">
+          <li>Website and web applications development</li>
+          <li>Creation of email templates</li>
+          <li>Creation of Landing pages</li>
+          <li>Creation of online forms</li>
+          <li>Interactive Documentation</li>
+          <li>Games</li>
+        </ol>
+
+        
+        <em style="color: cornflowerblue;"><b>Since Html is just a skeleton, how does this wonderfull and beatiful web site created?⁉️</b> </em>, I gat you,
+        html work together with other languages to make the web site more attractive. Mainly used languages are <strong>CSS </strong> and <strong>JAVASCRIPT</strong>.
+        CSS is used to modify the web site or web page, e.g changing font color, background color e.t.c while JAVASCRIPT on other other hand is used to modify how the user interact with the web page.
+        ⚠️‼️<strong style="color: red;">HTML with no CSS and JAVASCRIPT is useless, You better learn CSS and JAVASCRIPT later after learnig HTML</strong>‼️⚠️
+      </section>
+
+      <h2 style="color: rgb(94, 7, 235);">Installation of html development environment</h2>
+
+      <strong style="font-size: 19px;"><u>Setup guide:</u></strong>
+
+      <ul>
+        <li>Install a text editor/IDE for html like:</li>
+
+          <ul style="color: darkcyan;">
+            <li>Visual Studio code(vs code)</li>
+            <li>Sublime text</li>
+            <li>Html notepad (Notepad++)</li>
+            <li>brackets</li>
+            <li>Atom</li>
+                <em style="color: blue;">*In my case I'll use vs code through out this tutorials</em>
+          </ul>
+
+        <li>Makensure you have a web browser(like <em style="color: chocolate;">chrome,firefox</em>) for testing your html code</li>
+        <li>Optionally store extensions for live preview</li>
+      </ul>
+
+      If you'll be using vs code, here is some important extensions to install, but if you're cormfortable with other 
+      text editors like sublime, no problem; <br>
+      I like vs code cause it supports many languages like html, python, javascript, css and others;
+      here is a picture of some basic extensions you need to have in your vs code:
+      
+      <div style="background-color: blueviolet;">
+        bhjhgfdsds
+      <img src="images/vs code exten.png" alt="vs code extensions" style="float: left; width: 250px;height: 250px;">
+      </div>
+      
+      <section id="section2">
+
+          <h2 style="color: blueviolet;"><b>Basic concepts in HTML</b></h2>
+
+          <p>
+              <h3>Elements</h3>
+
+            Html elements are building blocks of any html page which define the document structure. 
+            Each element consist of start/opening tag, optional attribute, the content and closing tag.
+
+            <ul>
+              <li><strong>Tags</strong></li> Markup written inside &lt;&gt; e.g paragrph tag (&lt;p&gt;)
+              there are normally two tags i.e openning and closing tags e.g
+              
+              <ul>
+                <li><u><strong>opening tag:</strong></u></li> like  &lt;p&gt; (starts a new paragragh)
+                <li><u><strong>closing tag:</strong></u></li> like &lt;/p&gt; (ends a paragraph)
+                <li><u><strong>open ended tags:</strong></u></li> are tags that dont have 
+                closing tags e.g break tag (&lt;br&gt;) used for breaking lines. <br>
+                This is the general syntax is <em style="color: chocolate;">&lt;tag&gt;&lt;/tag&gt;</em>
+              </ul>
+
+              <li><strong>Attributes</strong></li> These are additional information about the element e.g
+                <em style="color: chocolate;">&lt;h2 style: "color: red;" &gt; Red heading&lt;/h2&gt;</em>
+              <li><strong>Content</strong></li> This is the actual data or text e.g <em style="color: chocolate;">red heading</em> inthe example above
+
+            </ul>
+
+          <h2 style="color: darkorchid;">Simple web page structure</h2>
+
+            <div style="background-color: antiquewhite;">
+
+              <em>
+              &lt;DOCTYPE html&gt;  <br>
+              &lt;html&gt; <br>
+              &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;head&gt; <br>
+              &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;title&gt;my first web page&lt;/title&gt; <br>
+              &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;/head&gt; <br>
+              &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;body&gt; <br>
+              &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;h1&gt;this is a heading&lt;/h1&gt; <br>
+              &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;p&gt;my first paragraph&lt;/p&gt; <br>
+              &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;p&gt;my second paragraph&lt;/p&gt; <br>
+              &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;/body&gt; <br>
+              &lt;/html&gt; <br>
+              </em>
+              
+              <a href="html_structure.txt" style="color: blue;">click to view the source code</a> |
+              <a href="html_structure.txt" download="" style="color: blue;">click to download the source code</a>
+              <br>
+            </div>
+
+      </section>
+
+      <section id="section3">
+
+        <br>
+        <h2 style="color: brown;">Basic html tags</h2>
+
+        <ol>
+          <li><strong>&lt;!DOCTYPE html &gt;</strong> - tells the browser the version of html to expect </li> 
+          <li><strong>&lt;html&gt; &lt;/html&gt;</strong> - covers the entire document </li>
+          <li><strong>&lt;head&gt; &lt;/head&lt;</strong> - contains the head contents like title, css, javascript e.t.c</li>
+          <li><strong>&lt;title&gt; &lt;/title&gt;</strong> - is the title of the document that is shown in the browsers tab </li>
+
+          <img src="images/title.png" alt="an illustration of how title tag is displayed in the browser">
+
+          <li><strong>&lt;body&gt; &lt;/body&gt;</strong> - contain all the content visible in the web page like image, paragraph e.t.c</li> <br>
+          <li><strong>Links:</strong> - This mark a hyperlink arounds the link text. When clicked by the user, the browser loads the page in the HREF attribute</li> 
+
+          <ul>
+            <li><strong style="color: darkblue;">Basic format: </strong><em style="color: chocolate;">&lt;a href=&quot;URL&quot;&gt;text for the link&lt;/a&gt;</em></li>
+
+            <ul>
+              <li>only the <b style="color: blue;">&quot;text for the link&quot;</b> will be displyed in the browser. for example</li>
+              <img src="images/link.png" alt="code example for a link"> <br>
+              -like in this example, the word <strong style="color: brown;">go to youtube</strong> will be the one shown in the browser, 
+              when a user click <strong style="color: brown;">go to youtube</strong>, the browser will load the <em style="color: green;">www.youtube.com/</em> page
+              <br> Example of link: <a href="www.youtube.com/" target="_blank">click to go to youtube</a>
+            </ul>
+
+            <br>
+
+            <li><strong style="color: darkblue;">Target atrribute: </strong> used to specify the the window/tab should be used by the linked page</li>
+            
+            <ul>
+              <li><strong style="color: darkcyan;">target = &quot;_self&quot;:</strong>The linked page to open in teh current working tab/window </li>
+              <img src="images/_self.png" alt="code examlple of _self target">
+               For example;<a href="https://www.youtube.com/" target="_self">go to youtube</a>
+              this link will open youtube in this page/tab.
+              <li><strong style="color: darkcyan;">target = &quot;_blank&quot;:</strong>The linked page opens in a new tab/windows</li>
+              <img src="images/_blank.png" alt="code example of _self target">
+               example;<a href="https://www.youtube.com/" target="_blank">go to youtube</a>
+              this will open youtube in another new page/tab.
+            </ul>
+
+          </ul> <br>
+
+          <li><strong>image tag:</strong> (<em style="color: chocolate;">&lt;img&gt; </em>)</li>
+
+          -basic syntax: <em style="color: chocolate;">&lt;img src=&quot; &quot; alt=&quot; &quot; &gt; </em><br>
+          <img src="images/img.png" alt="a picture of a code example of image tag"> <br>
+
+          The <strong><em style="color: red;">src: </em></strong> Is used to specify the source of the image <br>
+          The <strong><em style="color: red;">alt:</em></strong> Attribute is used as an alternative text that tells 
+          more about the image incase the image fails to load. <br>
+
+          <li><strong>lists: </strong></li> in html there are two types of lists:
+
+          <ol type="i">
+            <li><strong><em style="color: darkviolet;">Unordered list: </em></strong></li> are lists with bullets. For example; <br>
+
+              <ul style="color: rgb(65, 128, 2);">
+                <li>fruits</li>
+                <li>vegetables</li>
+                <li>cerials</li>
+              </ul>
+
+            <li><strong><em style="color: darkviolet;">Ordered list:</em></strong></li> Are list with numbers sre letters in a sequencial order.
+              For example:
+
+              <ol type="a" style="color: rgb(8, 84, 226);">
+                <li>banana</li>
+                <li>apple</li>
+                <li>mango</li>
+              </ol>
+
+            <li><strong><em style="color: darkviolet;">Nested list:</em></strong></li> These are list within a list. Example;
+
+             <ol type="A" style="color: brown;">
+              <li><strong><u>Fruits;</u></strong></li>
+
+              <ul style="color: rgb(55, 4, 104);">
+                <li>Mango🥭</li>
+                <li>Banana🍌</li>
+                <li>Apple🍎</li>
+              </ul>
+
+              <li><strong><u>Vegatables;</u></strong></li>
+
+              <ul style="color: rgb(8, 215, 223);">
+                <li>Spinach🥬</li>
+                <li>Kales🥦</li>
+                <li>pepper🌶️</li>
+              </ul>
+
+              <li><strong><u>Cerials;</u></strong></li>
+
+              <ul style="color: rgb(34, 71, 138);">
+                <li>Maize🌽</li>
+                <li>Wheat🌾</li>
+                <li>Beans🫘</li>
+              </ul>
+
+            </ol> 
+
+             <a href="lists.txt">click to view the source code</a> | <a href="lists.txt" download="" style="color: rgb(10, 25, 241);">click to download the source code</a>
+          
+          </ol>
+
+          <li><strong>Tables:</strong></li> 
+
+          Tables in html are used to display data in rows and columns, They consist of:
+          &lt;tables&gt;, &lt;tr&gt;(table row),&lt;th&gt;(table header) and &lt;td&gt;(table data) colunms.
+          Examples of tables;
+
+          <ol type="i">
+
+            <li><b><u style="color: rgb(73, 145, 1);">Basic table;</u></b></li>
+
+              <table style="background-color: bisque;">
+                <tr style="color: brown;">
+                  <th>No.</th>
+                  <th>Language</th>
+                  <th>Full form</th>
+                  <th>Type</th>
+                  <th>File extension</th>
+                </tr>
+
+                <tr>
+                    <td>1.</td>
+                    <td>HTML</td>
+                    <td>HyperText Markup Language</td>
+                    <td>markup language</td>
+                    <td>.html</td>
+                </tr>
+
+                <tr>
+                    <td>2.</td>
+                    <td>CSS</td>
+                    <td>cascading Style Sheet Language</td>
+                    <td>Style Sheet Language</td>
+                    <td>.css</td>
+                </tr>
+
+                <tr>
+                    <td>3.</td>
+                    <td>JAVASCRIPT</td>
+                    <td><del>none</del></td>
+                    <td>Programing Language</td>
+                    <td>.js</td>
+                </tr>
+
+                <tr>
+                    <td>4.</td>
+                    <td>PYTHON</td>
+                    <td><del>none</del></td>
+                    <td>Programing Language</td>
+                    <td>.py</td>
+                </tr>
+              </table>
+
+              <br>
+
+            <li><strong><u  style="color: rgb(73, 145, 1);">Table with border;</u></strong></li>
+
+                <table border="5" style="background-color: rgb(6, 221, 52);">
+
+                    <thead style="color: red; background-color: cadetblue;">
+                      <tr>
+                        <th>No.</th>
+                        <th>Language</th>
+                        <th>Full form</th>
+                        <th>Type</th>
+                        <th>File extension</th>
+                      </tr>
+
+                    </thead>
+
+                    <tbody style="background-color: rgb(8, 185, 185);">
+
+                      <tr>
+                        <td>1.</td>
+                        <td>HTML</td>
+                        <td>HyperText Markup Language</td>
+                        <td>markup language</td>
+                        <td>.html</td>
+                      </tr>
+
+                      <tr>
+                        <td>2.</td>
+                        <td>CSS</td>
+                        <td>cascading Style Sheet Language</td>
+                        <td>Style Sheet Language</td>
+                        <td>.css</td>
+                      </tr>
+
+                      <tr>
+                        <td>3.</td>
+                        <td>JAVASCRIPT</td>
+                        <td><del>none</del></td>
+                        <td>Programing Language</td>
+                        <td>.js</td>
+                      </tr>
+
+                      <tr>
+                        <td>4.</td>
+                        <td>PYTHON</td>
+                        <td><del>none</del></td>
+                        <td>Programing Language</td>
+                        <td>.py</td>
+                      </tr>
+
+                    </tbody>
+                </table>
+
+          </ol>
+
+          <a href="own_tables.txt" style="color: rgb(25, 11, 221);">click to view the source of tables</a> | 
+          <a href="own_tables.txt" download="" style="color: rgb(25, 11, 221);">click to download the source code for tables</a> <br>
+
+          <li><strong>Form:</strong></li> 
+          
+          They are used in html to collect user input. They contain elements like
+           checkboxes, radio buttons and submmit buttons.
+           examples;
+
+          <ol>
+
+            <li><strong style="color: rgb(126, 9, 235);">Basic form;</strong></li> 
+
+              <form action="/submit" method="post" style="background-color: darkkhaki;">
+
+                <label for="name">Full name:</label>
+                <input type="text">
+
+                <label for="maritual status">maritual status:</label>
+                <input type="text"> <br>
+                
+                <label for="Nationality">Nationality:</label>
+                <input type="text">
+                
+                <label for="Religion">Religon:</label>
+                <input type="text"> <br>
+
+                <label for="age">Age:</label>
+                <input type="text">
+
+                <label for="email">Email:</label>
+                <input type="text">
+
+                <label for="phone no">Phone no:</label>
+                <input type="text">  <br>
+
+                <button 
+                style="border-radius: 5px;
+                background: green;
+                border-color: red;
+                ">
+                
+                <input type="submit" value="submit"
+                style="background-color: rgb(36, 129, 250); border-radius: 50px; border-color: brown; cursor: pointer;">
+                </button>
+
+              </form> <br>
+
+            <li><strong style="color: rgb(126, 9, 235);">Input types;</strong></li>
+
+            <div style="background-color: rgb(180, 175, 175);">
+
+              Text input type: <input type="text" placeholder="Name"> <br>
+              Password input type: <input type="password" placeholder="password"> <br>
+              Number input type: <input type="number" min="1" max="6" placeholder="year of study"> <br>
+              Date input time: <input type="date"> <br>
+              Checkbox: <input type="checkbox"> <br>
+              Radio: <input type="radio"> <br>
+
+              <button 
+                style="border-radius: 5px;
+                background: rgb(143, 6, 13);
+                border-color: rgb(167, 6, 231);
+                ">
+
+                <input type="submit" value="submit"
+                style="background-color: rgb(18, 238, 172); border-radius: 50px; border-color: brown; cursor: pointer;">
+
+                </button>
+            </div>
+
+          </ol>
+
+           <a href="forms.html" target="_blank">click to interact with combined form</a>
+           It's a small project for log in page and has links for the source code
+
+          <li><strong>Text formating;</strong></li>
+
+            <ol type="a">
+
+              <li><b>bold: </b>  (<em>&lt;b&gt;text here&lt;/b&gt;</em>)</li>
+              This is a <b>bold text</b>
+
+              <li><strong>strong: </strong>  (<em>&lt;strong&gt;text here&lt;/strong&gt;</em>)</li>
+              This is a <strong>strong text</strong>
+
+              <li><b>italic: </b>  (<em>&lt;i&gt;text here&lt;/i&gt;</em>)</li>
+              This is an <i>italic text</i>
+
+              <li><b>emphasize: </b>  (<em>&lt;em&gt;text here&lt;/em&gt;</em>)</li>
+              This is an <em>emphasized text</em>
+
+              <li><b>highlight: </b>  (<em>&lt;mark&gt;text here&lt;/mark&gt;</em>)</li>
+              This is a <mark>highlighed text</mark>
+
+              <li><b>deleted text: </b>  (<em>&lt;del&gt;text here&lt;/del&gt;</em>)</li>
+              This is a <del>deleted text</del>
+
+              <li><b>insert text: </b>  (<em>&lt;ins&gt;text here&lt;/ins&gt;</em>)</li>
+              This is <ins>inserted text</ins>
+
+            </ol><br>
+
+          <li><strong>Audios and Videos</strong></li>
+          The following attributes are used in both video and audio in html;
+
+          <ul>
+            <li><em><strong style="color: rgb(238, 8, 238);">controls:</strong></em> shows the play/pause buttons.</li>
+            <li><em><strong style="color: rgb(238, 8, 238);">autoplay:</strong></em> video/audio to play automatically.</li>
+            <li><em><strong style="color: rgb(238, 8, 238);">loop:</strong></em> audio/video to play repeatedly.</li>
+            <li><em><strong style="color: rgb(238, 8, 238);">muted:</strong></em> video/audio to start while muted  first.</li>
+            <li><em><strong style="color: rgb(238, 8, 238);">preload:</strong></em> preloads the content(auto,meta,none).</li>
+          </ul> <br>
+
+          Attributes for videos only:
+
+          <ul>
+
+            <li><em><strong style="color: rgb(99, 20, 189);">poster = "image.jpg":</strong></em> Shows thumbnail before playing.</li>
+            <li><em><strong style="color: rgb(99, 20, 189);">width:</strong></em> specifies te width of the video.</li>
+            <li><em><strong style="color: rgb(99, 20, 189);">height:</strong></em> specifies the height of the video.</li>
+
+          </ul>
+
+          <br>
+          Lets break it down with examples;
+
+          <ol type="i">
+
+            <li><strong>Audio</strong></li>
+
+              - Html allows you to add audio in your web page by <em style="color: chocolate;">&lt;audio src=&quot; &quot;&gt; &lt;/audio&gt;</em>
+              <img src="audio.png" alt="image of audio code example"> <br>
+              for example; <br>
+
+              <audio src="064 What_A_Beautiful_Name_-_Hillsong_Worship.mp3" controls style="background-color: blueviolet;">Your browser doesn't support audio</audio> <br>
+
+            <li><strong>Video:</strong></li>
+
+              -Html allows you to add videos in html by <em style="color: chocolate;">&lt;video src=&quot; &quot;&gt; &lt;/video&gt;</em> <br>
+
+              <img src="vedio.png" alt="image of video code"> <br>
+
+              <strong style="color: brown;">Useful attributes for videos:</strong><br>
+              for example: <br>
+
+              <video src="HTML Tutorial for Beginners_ HTML Crash Course.mp4" controls width="360" height="240" poster="images/niko.png" >
+                Your browser doesn't support video</video>
+
+          </ol><br>   
+
+        </ol>
+
+      </section>
+
+    </P>
+
+    </body>
+
+</html>
